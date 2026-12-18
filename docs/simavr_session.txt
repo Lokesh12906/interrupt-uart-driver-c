@@ -1,0 +1,16 @@
+
+UART driver ready. Type HELP
+> HELP
+HELP - list commands
+LED - LED ON|OFF
+STATS - UART error counters
+> LED ON
+LED ON
+> STATS
+rx_overflow=0 framing=0 overrun=0 parity=0
+> FOO
+ERR: unknown command
+> LED OFF
+LED OFF
+> 
+[sim end: state=2]
