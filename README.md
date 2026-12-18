@@ -36,7 +36,8 @@ Open the serial monitor at 115200 and type `HELP`, `LED ON`, `STATS`.
 ## Verification status
 - Host tests: ring buffer (full/empty/index wrap) and parser (CRLF, case, args, backspace, overflow): pass.
 - AVR build: compiles with `-Wall -Wextra -Werror`.
-- Wokwi run: <fill in after you run it, add a screenshot>
+- Wokwi: boot banner and prompt confirmed on the simulated Uno (TX path, 115200 baud).
+- simavr (cycle-accurate AVR simulator) with scripted keystrokes: full RX path verified (`HELP`, `LED ON/OFF`, `STATS`, unknown command). Transcript: `docs/simavr_session.txt`, harness: `test/simavr_harness.c`.
 
 ## Comparison with the Verilog UART
 <fill in: same frame format, baud divisor vs. my RTL baud generator, measured bit time in Wokwi's logic analyzer vs. testbench>
